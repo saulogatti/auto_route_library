@@ -1,4 +1,4 @@
-import 'package:auto_route/annotations.dart';
+import 'package:auto_route_generator/src/resolvers/auto_route_annotations.dart';
 import 'package:auto_route_generator/src/models/route_parameter_config.dart';
 import 'package:lean_builder/builder.dart';
 import 'package:lean_builder/element.dart';
