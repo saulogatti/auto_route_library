@@ -1,9 +1,9 @@
 name: auto_route
 description: AutoRoute is a declarative routing solution, where everything needed for navigation is automatically generated for you.
-version: 11.2.0
-homepage: https://github.com/Milad-Akarie/auto_route_library
+version: 11.3.0
+homepage: https://github.com/saulogatti/auto_route_library
 screenshots:
-  - description: 'Auto Route Logo'
+  - description: "Auto Route Logo"
     path: art/auto_route_logo.png
 topics:
   - navigation
@@ -11,26 +11,29 @@ topics:
   - auto-route
   - nested-navigation
   - deep-linking
-
+publish_to: none
 environment:
-  sdk: ">=3.0.0 <4.0.0"
-  flutter: ">=3.16.0"
+  sdk: ">=3.14.0 <4.0.0"
+  flutter: ">=3.50.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  path: ^1.9.0
-  web: ^1.0.0
-  collection: ^1.18.0
-  meta: ^1.16.0
+  path: ^1.9.1
+  web: ^1.1.2
+  collection: ^1.19.1
+  meta: ^1.19.0
 
-
-  cupertino_ui: any
-  material_ui: any
+  cupertino_ui: ^1.1.7
+  material_ui: ^1.12.0
 dev_dependencies:
-  build_runner:
-  mockito: ^5.6.1
-  auto_route_generator: ^10.4.0
+  build_runner: ^2.17.1
+  mockito:
+    git:
+      url: https://github.com/dart-lang/build.git
+      path: builder_pkgs/mockito
+    version: ^5.8.2-wip
+  auto_route_generator: ^10.7.0
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
@@ -38,5 +41,3 @@ dev_dependencies:
 dependency_overrides:
   auto_route_generator:
     path: ../auto_route_generator
-
-
