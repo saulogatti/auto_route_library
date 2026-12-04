@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:auto_route/annotations.dart';
 import 'package:auto_route_generator/src/lean_builder/resolvers/lean_route_config_resolver.dart';
 import 'package:auto_route_generator/src/lean_builder/resolvers/lean_type_resolver.dart';
+import 'package:auto_route_generator/src/resolvers/auto_route_annotations.dart';
 import 'package:lean_builder/builder.dart';
 import 'package:lean_builder/element.dart';
 

@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:auto_route/annotations.dart';
 import 'package:auto_route_generator/src/code_builder/library_builder.dart';
 import 'package:auto_route_generator/src/lean_builder/resolvers/lean_router_config_resolver.dart';
 import 'package:auto_route_generator/src/models/route_config.dart';
 import 'package:auto_route_generator/src/models/router_config.dart';
 import 'package:auto_route_generator/src/models/routes_list.dart';
+import 'package:auto_route_generator/src/resolvers/auto_route_annotations.dart';
 import 'package:lean_builder/builder.dart';
 import 'package:lean_builder/element.dart';
 
