@@ -1,3 +1,17 @@
+> **This is a fork.** The original project is
+> [Milad-Akarie/auto_route_library](https://github.com/Milad-Akarie/auto_route_library), created and
+> maintained by Milad Akarie. This fork is maintained by [Saulo Gatti](https://github.com/saulogatti)
+> and is not affiliated with or endorsed by the original author.
+>
+> What differs from upstream:
+>
+> - Dependencies updated to newer versions.
+> - The annotations moved into `auto_route_generator`, which now depends on `meta` instead of `auto_route`.
+> - The obsolete lean builder files were removed.
+>
+> This fork is not published to pub.dev; use it as a git dependency. The badges, Discord and donation
+> links below belong to the original project. Please do not report problems with this fork upstream.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Milad-Akarie/auto_route_library/master/art/auto_route_logo.svg" height="170" alt="auto_route_logo">
 </p>
