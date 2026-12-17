@@ -1,3 +1,29 @@
+## 11.0.0 [Breaking Changes]
+
+- **BREAKING CHANGE**: remove the lean builder implementation and the `lean_builder` dependency;
+  code generation now runs only through `build_runner`
+
+## 10.7.0
+
+- **CHORE**: raise the minimum SDK to Dart 3.14.0
+- **CHORE**: require `build` ^5.0.0, `source_gen` ^4.3.1 and `analyzer` ^14.7.0; older analyzer
+  versions are no longer supported
+- **CHORE**: update `code_builder` to ^4.13.0, `dart_style` to ^3.1.14, `glob` to ^2.2.0 and
+  `build_runner` to ^2.17.1
+- **CHORE**: resolve `lean_builder` from a git fork
+- **CHORE**: set `publish_to: none`; this fork is used as a git dependency
+- **REFACTOR**: keep a copy of the annotation definitions inside the generator and depend on `meta`
+  instead of `auto_route`
+
+---
+
+Versions above this line are releases of the fork
+[saulogatti/auto_route_library](https://github.com/saulogatti/auto_route_library) and are not
+published to pub.dev. Versions below come from the original project,
+[Milad-Akarie/auto_route_library](https://github.com/Milad-Akarie/auto_route_library).
+
+---
+
 ## 10.6.0
 - **CHORE**: update analyzer constraints to support versions >=10.0.0 <14.0.0
 - **CHORE**: update lean_builder dependency to ^1.2.0

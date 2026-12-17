@@ -1,3 +1,34 @@
+## 11.4.1
+
+- **CHORE**: update `cupertino_ui` to ^1.1.8 and `material_ui` to ^1.14.0
+- **CHORE**: use `mockito` ^5.9.0 from pub.dev instead of the git dependency (dev only)
+- **CHORE**: resolve `auto_route_generator` from this fork's git repository and drop the
+  `dependency_overrides` path entry (dev only)
+- **DOCS**: add the fork notice to the README and the fork copyright to the license files
+
+## 11.4.0
+
+- **CHORE**: require `auto_route_generator` ^11.0.0, the release without lean builder (dev only)
+
+## 11.3.0
+
+- **CHORE**: raise the minimum SDK to Dart 3.14.0 and Flutter 3.50.0
+- **CHORE**: update `path` to ^1.9.1, `web` to ^1.1.2, `collection` to ^1.19.1 and `meta` to ^1.19.0
+- **CHORE**: pin `cupertino_ui` to ^1.1.7 and `material_ui` to ^1.12.0 (previously `any`)
+- **CHORE**: update `build_runner` to ^2.17.1 and `auto_route_generator` to ^10.7.0 (dev only)
+- **CHORE**: set `publish_to: none`; this fork is used as a git dependency
+- **REFACTOR**: use private named initializing formals in constructors and reformat the code, no
+  behavior change
+
+---
+
+Versions above this line are releases of the fork
+[saulogatti/auto_route_library](https://github.com/saulogatti/auto_route_library) and are not
+published to pub.dev. Versions below come from the original project,
+[Milad-Akarie/auto_route_library](https://github.com/Milad-Akarie/auto_route_library).
+
+---
+
 ## 11.2.0
 - **CHORE:** Migrate to material_ui and cupertino_ui packages
 ## 11.1.0
